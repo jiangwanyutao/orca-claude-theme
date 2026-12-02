@@ -4,36 +4,36 @@
   "tokens": {
     "--background": "#262624",
     "--editor-surface": "#1A1A19",
-    "--foreground": "#ECE9E0",
+    "--foreground": "#E3DFD6",
     "--card": "#30302D",
-    "--card-foreground": "#ECE9E0",
+    "--card-foreground": "#E3DFD6",
     "--popover": "#30302D",
-    "--popover-foreground": "#ECE9E0",
+    "--popover-foreground": "#E3DFD6",
     "--primary": "#D97757",
     "--primary-foreground": "#201914",
     "--secondary": "#383833",
-    "--secondary-foreground": "#ECE9E0",
+    "--secondary-foreground": "#E3DFD6",
     "--muted": "#383833",
     "--muted-foreground": "#B9B3A7",
     "--accent": "#2E2E2B",
-    "--accent-foreground": "#ECE9E0",
+    "--accent-foreground": "#E3DFD6",
     "--border": "#494840",
     "--input": "#494840",
     "--ring": "#D97757",
 
     "--sidebar": "#20201E",
-    "--sidebar-foreground": "#ECE9E0",
+    "--sidebar-foreground": "#E3DFD6",
     "--sidebar-primary": "#D97757",
     "--sidebar-primary-foreground": "#201914",
     "--sidebar-accent": "#2E2E2B",
-    "--sidebar-accent-foreground": "#ECE9E0",
+    "--sidebar-accent-foreground": "#E3DFD6",
     "--sidebar-border": "#494840",
     "--sidebar-ring": "#D97757",
 
     "--worktree-sidebar": "#20201E",
-    "--worktree-sidebar-foreground": "#ECE9E0",
+    "--worktree-sidebar-foreground": "#E3DFD6",
     "--worktree-sidebar-accent": "#2E2E2B",
-    "--worktree-sidebar-accent-foreground": "#ECE9E0",
+    "--worktree-sidebar-accent-foreground": "#E3DFD6",
     "--worktree-sidebar-active": "#2D2C28",
     "--worktree-sidebar-border": "#494840",
     "--worktree-sidebar-active-border": "#D97757",
@@ -41,7 +41,7 @@
 
     "--tab-bar": "#20201E",
     "--tab-active": "#262624",
-    "--tab-active-foreground": "#ECE9E0",
+    "--tab-active-foreground": "#E3DFD6",
     "--tab-active-indicator": "#D97757",
     "--tab-inactive": "#20201E",
     "--tab-inactive-foreground": "#B9B3A7",
@@ -57,7 +57,7 @@
     "--chat-inline-code-foreground": "#EDA184",
     "--chat-code-block": "#1A1A19",
     "--chat-selection": "#493A30",
-    "--chat-selection-foreground": "#ECE9E0",
+    "--chat-selection-foreground": "#E3DFD6",
     "--text-link": "#EDA184",
 
     "--diff-added": "#A4BF88",
@@ -169,7 +169,7 @@
         "meta.brace"
       ],
       "settings": {
-        "foreground": "#ECE9E0"
+        "foreground": "#E3DFD6"
       }
     },
     {
