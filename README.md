@@ -17,9 +17,9 @@ An authentic **Claude Code** aesthetic theme for [Orca](https://github.com/stabl
   - **Claude Dark (Midnight OLED)**: Deep pitch-black canvas (`#141413` / `#0C0C0B`), vibrant glowing accents.
   - **Claude Light**: Soft neutral paper canvas (`#F7F6F3` / `#F0EFEB`), readable charcoal ink (`#2A2925`), and deep clay terracotta (`#A3442B`).
   - **Claude Light (Pure White)**: Clean high-contrast pure white canvas (`#FFFFFF` / `#F7F6F2`) for well-lit environments.
-- 💬 **Full Orca Chat AI Suite (100% Token Coverage · 73/73 Tokens)**: User message bubbles, bold emphasis, muted timestamps, terracotta code pills, paper code blocks, and custom chat text selection.
+- 💬 **Full Orca Chat AI Suite**: User message bubbles, bold emphasis, muted timestamps, terracotta code pills, paper code blocks, and custom chat text selection.
 - 🔀 **Diff & Git Highlighting**: Balanced line-level backgrounds and crisp character-level emphasis for fatigue-free code reviews.
-- 💻 **4 Claude Terminal Presets**: Matching 16-color ANSI palettes, supporting Claude Terracotta and High-contrast Charcoal cursors, tuned for CLI coding agents (Claude Code CLI, Codex, etc.).
+- 💻 **5 Claude Terminal Presets**: Matching 16-color ANSI palettes, one for each theme variant plus a High-contrast Charcoal cursor option, tuned for CLI coding agents (Claude Code CLI, Codex, etc.).
 - 📁 **Semantic Folders & 27 File Icons**: Folder-aware icons for `src/`, `components/`, `docs/`, `test/`, `dist/`, `public/`, `config/`, `.git/`, and `node_modules/`, plus 27 language/file icons, all tuned to stay legible on both light and dark sidebars.
 - 🎨 **Editorial Syntax Colors**: Refined Morandi TextMate token color scheme providing warm, distraction-free syntax highlighting with dedicated scopes for parameters, decorators, and regular expressions.
 - ✨ **Unified Hover Hierarchy**: Cohesive, subtle hover highlights across top navigation items, worktrees, and file tree folders.

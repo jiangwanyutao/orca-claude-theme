@@ -3,13 +3,13 @@
   "id": "claude-theme",
   "publisher": "jiangwanyutao",
   "name": "Claude Theme for Orca",
-  "version": "1.5.2",
+  "version": "1.6.0",
   "execution": "data",
   "description": "Authentic Claude Code aesthetic for Orca: warm charcoal and ivory canvases, midnight and pure white variants, signature terracotta accents, full chat suite, terminal themes, and semantic folder icons.",
   "license": "MIT",
   "repository": "https://github.com/jiangwanyutao/orca-claude-theme",
   "engines": {
-    "orca": ">=1.4.245"
+    "orca": ">=1.4.254"
   },
   "contributes": {
     "themes": [
@@ -49,6 +49,11 @@
         "id": "claude-light",
         "title": "Claude Light",
         "path": "terminal/claude-light.json"
+      },
+      {
+        "id": "claude-light-pure",
+        "title": "Claude Light (Pure White)",
+        "path": "terminal/claude-light-pure.json"
       },
       {
         "id": "claude-light-charcoal",

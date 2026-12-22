@@ -36,13 +36,12 @@
     "--worktree-sidebar-accent-foreground": "#2A2925",
     "--worktree-sidebar-active": "#E8E6E0",
     "--worktree-sidebar-border": "#DCDAD4",
+    "--worktree-sidebar-section-divider": "#DCDAD4",
     "--worktree-sidebar-active-border": "#A3442B",
     "--worktree-sidebar-ring": "#A3442B",
 
     "--tab-bar": "#F0EFEB",
-    "--tab-active": "#F7F6F3",
     "--tab-active-foreground": "#2A2925",
-    "--tab-active-indicator": "#A3442B",
     "--tab-inactive": "#F0EFEB",
     "--tab-inactive-foreground": "#524E48",
     "--split-divider": "#DCDAD4",
@@ -59,6 +58,7 @@
     "--chat-selection": "#E6DDD5",
     "--chat-selection-foreground": "#2A2925",
     "--text-link": "#91402B",
+    "--editor-selection": "#A3442B26",
 
     "--diff-added": "#3D5F2C",
     "--diff-added-background": "#EAF1E4",
